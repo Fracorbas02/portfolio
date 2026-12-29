@@ -28,7 +28,7 @@
 
   const BASE_URL     = 'https://docs.bastienbonora.fr';
   const SITEMAP_URL  = BASE_URL + '/sitemap.xml';
-  const SNAPSHOT_URL = './src/JSON/docs.json?v=3';
+  const SNAPSHOT_URL = './src/JSON/docs.json?v=4';
 
   // Délai maximal d'une requête (sitemap, page, instantané) : au-delà,
   // l'AbortController coupe et le repli sur l'instantané local prend

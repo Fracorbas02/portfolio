@@ -27,8 +27,8 @@
 (() => {
   'use strict';
 
-  const FEED_URL     = 'https://docs.hexanibble.fr/blog/rss.xml';
-  const SNAPSHOT_URL = './src/JSON/articles.json?v=4';
+  const FEED_URL     = 'https://docs.bastienbonora.fr/blog/rss.xml';
+  const SNAPSHOT_URL = './src/JSON/articles.json?v=5';
 
   const escape = window.PORTFOLIO_HTML.escapeHTML;
   const isSafeHref = window.PORTFOLIO_HTML.isSafeHref;
